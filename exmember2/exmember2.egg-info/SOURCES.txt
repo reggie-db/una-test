@@ -1,0 +1,7 @@
+README.md
+main.py
+pyproject.toml
+exmember2.egg-info/PKG-INFO
+exmember2.egg-info/SOURCES.txt
+exmember2.egg-info/dependency_links.txt
+exmember2.egg-info/top_level.txt
